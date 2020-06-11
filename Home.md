@@ -1,6 +1,6 @@
 # ESIOS API errors
 
-wrong json
+## 26-27 october hour
 
 {'datetime': '2019-10-27T02:00:00.000+02:00',
   'datetime_utc': '**2019-10-27T00:00:00Z**',
